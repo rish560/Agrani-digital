@@ -506,9 +506,9 @@ export function ServicesSection({ onNavigateToContact }: ServicesSectionProps) {
     <section className="py-24 bg-background relative overflow-hidden">
       <div className="absolute inset-0 bg-[radial-gradient(circle_at_30%_20%,_oklch(0.15_0_0_/_0.03),transparent_50%),radial-gradient(circle_at_70%_60%,_oklch(0.15_0_0_/_0.02),transparent_50%)]" />
       
-      <div className="max-w-7xl mx-auto px-6 relative">
+      <div className="max-w-7xl mx-auto px-4 sm:px-6 relative">
         <motion.div 
-          className="text-center space-y-6 mb-20"
+          className="text-center space-y-6 mb-12 sm:mb-20"
           initial={{ opacity: 0, y: 20 }}
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true }}
@@ -518,16 +518,16 @@ export function ServicesSection({ onNavigateToContact }: ServicesSectionProps) {
             <div className="text-xs font-bold tracking-widest uppercase text-muted-foreground mb-4">
               What We Do
             </div>
-            <h2 className="text-5xl md:text-6xl font-bold tracking-tight">Our Services</h2>
+            <h2 className="text-3xl sm:text-4xl md:text-5xl lg:text-6xl font-bold tracking-tight">Our Services</h2>
           </div>
-          <p className="text-lg md:text-xl text-muted-foreground max-w-3xl mx-auto leading-relaxed">
+          <p className="text-base sm:text-lg md:text-xl text-muted-foreground max-w-3xl mx-auto leading-relaxed">
             Comprehensive consulting solutions designed to drive digital transformation, 
             optimize operations, and accelerate growth across your entire organization.
           </p>
         </motion.div>
 
         <motion.div 
-          className="grid grid-cols-1 lg:grid-cols-2 gap-6 md:gap-8 mb-20"
+          className="grid grid-cols-1 lg:grid-cols-2 gap-4 sm:gap-6 md:gap-8 mb-12 sm:mb-20"
           variants={containerVariants}
           initial="hidden"
           whileInView="visible"
@@ -548,14 +548,14 @@ export function ServicesSection({ onNavigateToContact }: ServicesSectionProps) {
           transition={{ delay: 0.2 }}
         >
           <div className="text-center space-y-4">
-            <h3 className="text-3xl md:text-4xl font-bold">Industries We Serve</h3>
-            <p className="text-muted-foreground max-w-2xl mx-auto leading-relaxed">
+            <h3 className="text-2xl sm:text-3xl md:text-4xl font-bold">Industries We Serve</h3>
+            <p className="text-sm sm:text-base text-muted-foreground max-w-2xl mx-auto leading-relaxed">
               Our domain expertise spans across multiple industries, enabling us to deliver 
               tailored solutions that address unique sector-specific challenges.
             </p>
           </div>
 
-          <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-6 gap-4">
+          <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-6 gap-3 sm:gap-4">
             {industries.map((industry, idx) => {
               const IconComponent = industry.icon
               return (

@@ -87,7 +87,7 @@ export function AboutSection() {
   ]
 
   return (
-    <section ref={ref} className="py-24 relative overflow-hidden bg-background">
+    <section ref={ref} className="py-12 sm:py-24 relative overflow-hidden bg-background">
       <div className="absolute inset-0 bg-gradient-to-br from-muted/50 via-background to-muted/30"></div>
       
       <div className="absolute inset-0 opacity-30 pointer-events-none">
@@ -96,9 +96,9 @@ export function AboutSection() {
         <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[600px] h-[600px] bg-amber-500/5 rounded-full blur-3xl"></div>
       </div>
 
-      <div className="max-w-7xl mx-auto px-6 relative">
+      <div className="max-w-7xl mx-auto px-4 sm:px-6 relative">
         <motion.div 
-          className="grid grid-cols-1 lg:grid-cols-2 gap-16 items-center mb-24"
+          className="grid grid-cols-1 lg:grid-cols-2 gap-8 lg:gap-16 items-center mb-12 sm:mb-24"
           initial={{ opacity: 0, y: 30 }}
           animate={isInView ? { opacity: 1, y: 0 } : {}}
           transition={{ duration: 0.6 }}
@@ -109,7 +109,7 @@ export function AboutSection() {
               <span className="text-sm font-medium">Who We Are</span>
             </div>
             
-            <h2 className="text-4xl md:text-5xl font-bold tracking-tight">
+            <h2 className="text-3xl sm:text-4xl md:text-5xl font-bold tracking-tight">
               About{' '}
               <span className="relative inline-block">
                 Agrani Digital
@@ -716,7 +716,7 @@ export function AboutSection() {
           </motion.div>
 
           <motion.div 
-            className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8"
+            className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 sm:gap-8"
             variants={containerVariants}
             initial="hidden"
             animate={isInView ? "visible" : "hidden"}
@@ -760,7 +760,7 @@ export function AboutSection() {
         </div>
 
         <motion.div 
-          className="mt-24 grid grid-cols-1 md:grid-cols-3 gap-8"
+          className="mt-12 sm:mt-24 grid grid-cols-1 md:grid-cols-3 gap-6 sm:gap-8"
           initial={{ opacity: 0, y: 30 }}
           animate={isInView ? { opacity: 1, y: 0 } : {}}
           transition={{ duration: 0.6, delay: 0.5 }}

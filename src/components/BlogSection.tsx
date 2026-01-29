@@ -679,8 +679,8 @@ export function BlogSection({ onNavigateToContact }: BlogSectionProps) {
 
   if (selectedPost) {
     return (
-      <section className="py-24 bg-background min-h-screen">
-        <div className="max-w-4xl mx-auto px-6">
+      <section className="py-12 sm:py-24 bg-background min-h-screen">
+        <div className="max-w-4xl mx-auto px-4 sm:px-6">
           <Button
             variant="ghost"
             onClick={() => setSelectedPost(null)}
@@ -697,7 +697,7 @@ export function BlogSection({ onNavigateToContact }: BlogSectionProps) {
 
             <div className="space-y-4">
               <Badge variant="secondary">{selectedPost.category}</Badge>
-              <h1 className="text-4xl md:text-5xl font-bold tracking-tight leading-tight">
+              <h1 className="text-3xl sm:text-4xl md:text-5xl font-bold tracking-tight leading-tight">
                 {selectedPost.title}
               </h1>
               
@@ -747,8 +747,8 @@ export function BlogSection({ onNavigateToContact }: BlogSectionProps) {
             </div>
 
             <div className="pt-8 border-t border-border">
-              <div className="bg-muted p-8 rounded-lg text-center space-y-4">
-                <h3 className="text-2xl font-bold">Want to Learn More?</h3>
+              <div className="bg-muted p-4 sm:p-8 rounded-lg text-center space-y-4">
+                <h3 className="text-xl sm:text-2xl font-bold">Want to Learn More?</h3>
                 <p className="text-muted-foreground">
                   Get in touch with our experts to discuss how these insights apply to your organization.
                 </p>
@@ -764,16 +764,16 @@ export function BlogSection({ onNavigateToContact }: BlogSectionProps) {
   }
 
   return (
-    <section className="py-24 bg-background">
-      <div className="max-w-7xl mx-auto px-6">
+    <section className="py-12 sm:py-24 bg-background">
+      <div className="max-w-7xl mx-auto px-4 sm:px-6">
         <motion.div 
-          className="text-center space-y-4 mb-16"
+          className="text-center space-y-4 mb-12 sm:mb-16"
           initial={{ opacity: 0, y: 20 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.6 }}
         >
-          <h2 className="text-4xl md:text-5xl font-bold tracking-tight">Insights & Perspectives</h2>
-          <p className="text-lg text-muted-foreground max-w-3xl mx-auto">
+          <h2 className="text-3xl sm:text-4xl md:text-5xl font-bold tracking-tight">Insights & Perspectives</h2>
+          <p className="text-base sm:text-lg text-muted-foreground max-w-3xl mx-auto">
             Expert analysis, industry trends, and practical guidance from our team of strategic and cloud consulting professionals.
           </p>
         </motion.div>

@@ -9,17 +9,17 @@ interface ContactSectionProps {
 
 export function ContactSection({ onNavigate }: ContactSectionProps) {
   return (
-    <section className="py-24 bg-foreground text-background">
-      <div className="max-w-7xl mx-auto px-6">
+    <section className="py-12 sm:py-24 bg-foreground text-background">
+      <div className="max-w-7xl mx-auto px-4 sm:px-6">
         <motion.div 
-          className="grid grid-cols-1 lg:grid-cols-2 gap-16 mb-16"
+          className="grid grid-cols-1 lg:grid-cols-2 gap-8 lg:gap-16 mb-12 lg:mb-16"
           initial={{ opacity: 0, y: 30 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.6 }}
         >
           <div className="space-y-8">
             <div className="space-y-4">
-              <h2 className="text-4xl md:text-5xl font-bold tracking-tight">Get in Touch</h2>
+              <h2 className="text-3xl sm:text-4xl md:text-5xl font-bold tracking-tight">Get in Touch</h2>
               <p className="text-background/80 leading-relaxed text-lg">
                 Ready to transform your business? We'd love to hear from you. Whether you have a specific 
                 project in mind or just want to explore possibilities, our team is here to help.

@@ -3,16 +3,16 @@ import { motion } from 'framer-motion'
 
 export function VisionMissionSection() {
   return (
-    <section className="py-24 bg-background">
-      <div className="max-w-7xl mx-auto px-6">
+    <section className="py-12 sm:py-24 bg-background">
+      <div className="max-w-7xl mx-auto px-4 sm:px-6">
         <motion.div 
-          className="text-center space-y-4 mb-16"
+          className="text-center space-y-4 mb-12 sm:mb-16"
           initial={{ opacity: 0, y: 20 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.6 }}
         >
-          <h2 className="text-4xl md:text-5xl font-bold tracking-tight">Vision & Mission</h2>
-          <p className="text-lg text-muted-foreground max-w-3xl mx-auto">
+          <h2 className="text-3xl sm:text-4xl md:text-5xl font-bold tracking-tight">Vision & Mission</h2>
+          <p className="text-base sm:text-lg text-muted-foreground max-w-3xl mx-auto">
             Our guiding principles that shape the future we're building and the impact we aspire to create.
           </p>
         </motion.div>

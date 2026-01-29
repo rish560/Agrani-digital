@@ -48,7 +48,7 @@ export function HeroSection({ onNavigateToServices, onNavigateToContact }: HeroS
         </svg>
       </div>
 
-      <div className="relative max-w-7xl mx-auto px-6 py-24 text-center">
+      <div className="relative max-w-7xl mx-auto px-4 sm:px-6 py-12 sm:py-24 text-center">
         <motion.div 
           className="space-y-8"
           variants={containerVariants}
@@ -64,7 +64,7 @@ export function HeroSection({ onNavigateToServices, onNavigateToContact }: HeroS
           
           <motion.h1 
             variants={itemVariants}
-            className="text-5xl md:text-7xl font-bold tracking-tight leading-[1.1] max-w-5xl mx-auto"
+            className="text-3xl sm:text-4xl md:text-5xl lg:text-7xl font-bold tracking-tight leading-[1.1] max-w-5xl mx-auto"
           >
             Transforming Businesses Through{' '}
             <span className="relative inline-block">
@@ -77,7 +77,7 @@ export function HeroSection({ onNavigateToServices, onNavigateToContact }: HeroS
 
           <motion.p 
             variants={itemVariants}
-            className="text-lg md:text-xl text-muted-foreground max-w-3xl mx-auto leading-relaxed font-body"
+            className="text-base sm:text-lg md:text-xl text-muted-foreground max-w-3xl mx-auto leading-relaxed font-body"
           >
             Agrani Digital empowers organizations to navigate complex technological landscapes with confidence. 
             We deliver world-class strategic consulting and cloud transformation services that drive measurable 
@@ -91,7 +91,7 @@ export function HeroSection({ onNavigateToServices, onNavigateToContact }: HeroS
             <Button
               size="lg"
               onClick={onNavigateToServices}
-              className="group text-base px-8 hover:tracking-wide transition-all duration-200"
+              className="group text-base px-6 sm:px-8 w-full sm:w-auto hover:tracking-wide transition-all duration-200"
             >
               Explore Our Services
               <ArrowRight className="ml-2 group-hover:translate-x-1 transition-transform" />
@@ -100,7 +100,7 @@ export function HeroSection({ onNavigateToServices, onNavigateToContact }: HeroS
               size="lg"
               variant="outline"
               onClick={onNavigateToContact}
-              className="text-base px-8 hover:bg-foreground hover:text-background transition-all duration-200"
+              className="text-base px-6 sm:px-8 w-full sm:w-auto hover:bg-foreground hover:text-background transition-all duration-200"
             >
               Get in Touch
             </Button>
