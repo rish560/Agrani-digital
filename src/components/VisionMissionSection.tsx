@@ -3,7 +3,7 @@ import { motion } from 'framer-motion'
 
 export function VisionMissionSection() {
   return (
-    <section className="py-12 sm:py-24 bg-background">
+    <section className="py-12 sm:py-24 bg-white">
       <div className="max-w-7xl mx-auto px-4 sm:px-6">
         <motion.div 
           className="text-center space-y-4 mb-12 sm:mb-16"
@@ -11,8 +11,8 @@ export function VisionMissionSection() {
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.6 }}
         >
-          <h2 className="text-3xl sm:text-4xl md:text-5xl font-bold tracking-tight">Vision & Mission</h2>
-          <p className="text-base sm:text-lg text-muted-foreground max-w-3xl mx-auto">
+          <h2 className="text-4xl sm:text-5xl md:text-6xl font-bold tracking-tight text-gray-900">Vision & Mission</h2>
+          <p className="text-lg sm:text-xl text-gray-600 max-w-3xl mx-auto">
             Our guiding principles that shape the future we're building and the impact we aspire to create.
           </p>
         </motion.div>
@@ -24,23 +24,23 @@ export function VisionMissionSection() {
           transition={{ duration: 0.6, delay: 0.2 }}
         >
           <div className="space-y-6">
-            <div className="inline-flex items-center gap-3 bg-foreground text-background px-6 py-3 rounded-full">
+            <div className="inline-flex items-center gap-3 bg-blue-600 text-white px-6 py-3 rounded-full">
               <Target size={24} weight="bold" />
               <span className="font-bold text-lg">Our Vision</span>
             </div>
 
             <div className="relative">
-              <div className="sketch-grain bg-card border-l-4 border-foreground p-8 rounded-lg space-y-4">
-                <p className="text-xl font-semibold leading-relaxed">
+              <div className="bg-blue-50 border-l-4 border-blue-600 p-8 rounded-lg space-y-4">
+                <p className="text-xl font-semibold leading-relaxed text-gray-900">
                   To be the world's most trusted partner in digital transformation, empowering organizations 
                   to harness the full potential of technology for sustainable competitive advantage.
                 </p>
-                <p className="text-muted-foreground leading-relaxed">
+                <p className="text-gray-600 leading-relaxed">
                   We envision a future where every business—regardless of size or industry—can leverage 
                   cutting-edge technology to innovate, grow, and thrive. Our vision extends beyond technical 
                   excellence to creating lasting value for our clients, their customers, and society at large.
                 </p>
-                <p className="text-muted-foreground leading-relaxed">
+                <p className="text-slate-300 leading-relaxed">
                   By 2030, we aim to have transformed 1,000+ organizations across the globe, establishing 
                   new benchmarks for strategic consulting excellence and cloud innovation.
                 </p>
@@ -59,37 +59,37 @@ export function VisionMissionSection() {
           </div>
 
           <div className="space-y-6">
-            <div className="inline-flex items-center gap-3 bg-foreground text-background px-6 py-3 rounded-full">
+            <div className="inline-flex items-center gap-3 bg-blue-600 text-white px-6 py-3 rounded-full">
               <Rocket size={24} weight="bold" />
               <span className="font-bold text-lg">Our Mission</span>
             </div>
 
             <div className="relative">
-              <div className="sketch-grain bg-card border-l-4 border-foreground p-8 rounded-lg space-y-4">
-                <p className="text-xl font-semibold leading-relaxed">
+              <div className="bg-blue-50 border-l-4 border-blue-600 p-8 rounded-lg space-y-4">
+                <p className="text-xl font-semibold leading-relaxed text-gray-900">
                   To deliver exceptional strategic and cloud consulting services that drive measurable 
                   business outcomes through innovation, expertise, and unwavering commitment to client success.
                 </p>
-                <p className="text-muted-foreground leading-relaxed">
+                <p className="text-gray-600 leading-relaxed">
                   We are committed to understanding our clients' unique challenges and opportunities, then 
                   crafting tailored solutions that align technology investments with business strategy. Our 
                   mission is realized through:
                 </p>
-                <ul className="space-y-2 text-muted-foreground">
+                <ul className="space-y-2 text-gray-600">
                   <li className="flex items-start gap-2">
-                    <span className="text-foreground mt-1">•</span>
+                    <span className="text-blue-600 mt-1">•</span>
                     <span>Providing strategic guidance that transforms vision into actionable roadmaps</span>
                   </li>
                   <li className="flex items-start gap-2">
-                    <span className="text-foreground mt-1">•</span>
+                    <span className="text-blue-400 mt-1">•</span>
                     <span>Delivering cloud solutions that are secure, scalable, and cost-effective</span>
                   </li>
                   <li className="flex items-start gap-2">
-                    <span className="text-foreground mt-1">•</span>
+                    <span className="text-blue-400 mt-1">•</span>
                     <span>Fostering a culture of continuous learning and innovation within our team</span>
                   </li>
                   <li className="flex items-start gap-2">
-                    <span className="text-foreground mt-1">•</span>
+                    <span className="text-blue-400 mt-1">•</span>
                     <span>Building enduring partnerships based on transparency and mutual respect</span>
                   </li>
                 </ul>

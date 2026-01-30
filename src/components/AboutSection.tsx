@@ -87,13 +87,13 @@ export function AboutSection() {
   ]
 
   return (
-    <section ref={ref} className="py-12 sm:py-24 relative overflow-hidden bg-background">
-      <div className="absolute inset-0 bg-gradient-to-br from-muted/50 via-background to-muted/30"></div>
+    <section ref={ref} className="py-12 sm:py-24 relative overflow-hidden bg-gray-50">
+      <div className="absolute inset-0 bg-gradient-to-br from-blue-50/50 via-white to-blue-50/30"></div>
       
       <div className="absolute inset-0 opacity-30 pointer-events-none">
-        <div className="absolute top-20 left-10 w-72 h-72 bg-purple-500/10 rounded-full blur-3xl"></div>
-        <div className="absolute bottom-20 right-10 w-96 h-96 bg-blue-500/10 rounded-full blur-3xl"></div>
-        <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[600px] h-[600px] bg-amber-500/5 rounded-full blur-3xl"></div>
+        <div className="absolute top-20 left-10 w-72 h-72 bg-blue-200/30 rounded-full blur-3xl"></div>
+        <div className="absolute bottom-20 right-10 w-96 h-96 bg-blue-200/20 rounded-full blur-3xl"></div>
+        <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[600px] h-[600px] bg-blue-100/20 rounded-full blur-3xl"></div>
       </div>
 
       <div className="max-w-7xl mx-auto px-4 sm:px-6 relative">
@@ -104,14 +104,14 @@ export function AboutSection() {
           transition={{ duration: 0.6 }}
         >
           <div className="space-y-6">
-            <div className="inline-flex items-center gap-2 px-4 py-2 bg-foreground/5 border border-foreground/10 rounded-full mb-4">
-              <Sparkle className="text-amber-500" weight="fill" size={20} />
-              <span className="text-sm font-medium">Who We Are</span>
+            <div className="inline-flex items-center gap-2 px-4 py-2 bg-blue-100 border border-blue-200 rounded-full mb-4">
+              <Sparkle className="text-blue-600" weight="fill" size={20} />
+              <span className="text-sm font-medium text-blue-700">Who We Are</span>
             </div>
             
-            <h2 className="text-3xl sm:text-4xl md:text-5xl font-bold tracking-tight">
+            <h2 className="text-4xl sm:text-5xl md:text-6xl font-bold tracking-tight text-gray-900">
               About{' '}
-              <span className="relative inline-block">
+              <span className="relative inline-block text-blue-600">
                 Agrani Digital
                 <motion.div
                   className="absolute -bottom-2 left-0 right-0 h-1 bg-gradient-to-r from-purple-500 via-blue-500 to-amber-500 rounded-full"
@@ -122,7 +122,7 @@ export function AboutSection() {
               </span>
             </h2>
             
-            <div className="space-y-4 text-muted-foreground leading-relaxed">
+            <div className="space-y-4 text-gray-600 leading-relaxed">
               <p className="text-lg">
                 Founded on the principle that technology should be an enabler of business strategy—not 
                 a constraint—Agrani Digital has grown into a trusted partner for organizations navigating 
@@ -727,22 +727,22 @@ export function AboutSection() {
                 <motion.div 
                   key={value.title} 
                   variants={itemVariants}
-                  className="group relative bg-card border border-border p-6 rounded-lg space-y-4 hover:shadow-xl hover:border-foreground/30 transition-all duration-300 overflow-hidden"
+                  className="group relative bg-white border border-gray-200 p-6 rounded-lg space-y-4 hover:shadow-[0_10px_30px_rgba(59,130,246,0.15)] hover:border-blue-300 transition-all duration-300 overflow-hidden"
                   whileHover={{ y: -8, scale: 1.02 }}
                 >
                   <div className={`absolute inset-0 bg-gradient-to-br ${value.color} opacity-0 group-hover:opacity-100 transition-opacity duration-300`}></div>
                   
                   <div className="relative z-10">
                     <motion.div 
-                      className={`w-14 h-14 bg-gradient-to-br ${value.color} border-2 border-foreground/10 rounded-xl flex items-center justify-center mb-1 group-hover:scale-110 transition-transform duration-300`}
+                      className={`w-14 h-14 bg-gradient-to-br ${value.color} border-2 border-gray-200 rounded-xl flex items-center justify-center mb-1 group-hover:scale-110 transition-transform duration-300`}
                       whileHover={{ rotate: 360 }}
                       transition={{ duration: 0.6 }}
                     >
                       <Icon size={28} weight="bold" className={value.iconColor} />
                     </motion.div>
                     
-                    <h4 className="text-xl font-bold font-body">{value.title}</h4>
-                    <p className="text-muted-foreground text-sm leading-relaxed">{value.description}</p>
+                    <h4 className="text-xl font-bold font-body text-gray-900">{value.title}</h4>
+                    <p className="text-gray-600 text-sm leading-relaxed">{value.description}</p>
                   </div>
 
                   <motion.div
@@ -772,7 +772,7 @@ export function AboutSection() {
           ].map((stat, index) => (
             <motion.div 
               key={stat.label}
-              className="relative group text-center space-y-3 p-8 bg-background/80 backdrop-blur-sm border-2 border-foreground/10 rounded-xl overflow-hidden hover:border-foreground/30 transition-all duration-300"
+              className="relative group text-center space-y-3 p-8 bg-white backdrop-blur-sm border-2 border-gray-200 rounded-xl overflow-hidden hover:border-blue-300 transition-all duration-300"
               whileHover={{ scale: 1.05, y: -5 }}
             >
               <div className={`absolute inset-0 bg-gradient-to-br ${stat.gradient} opacity-0 group-hover:opacity-10 transition-opacity duration-300`}></div>
@@ -786,7 +786,7 @@ export function AboutSection() {
                 {stat.number}
               </motion.div>
               
-              <div className="text-muted-foreground font-medium">{stat.label}</div>
+              <div className="text-gray-600 font-medium">{stat.label}</div>
               
               <motion.div
                 className="absolute bottom-0 left-0 right-0 h-1 bg-gradient-to-r opacity-0 group-hover:opacity-100 transition-opacity duration-300"

@@ -55,9 +55,9 @@ function App() {
   }, [])
 
   return (
-    <div className="min-h-screen bg-background">
+    <div className="min-h-screen bg-white">
       <motion.div
-        className="fixed top-0 left-0 right-0 h-1 bg-primary z-[100] origin-left"
+        className="fixed top-0 left-0 right-0 h-1 bg-gradient-to-r from-blue-600 to-blue-500 z-[100] origin-left"
         style={{ scaleX: scrollYProgress }}
       />
       

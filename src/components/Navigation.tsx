@@ -27,8 +27,8 @@ export function Navigation({ currentSection, onNavigate }: NavigationProps) {
   }
 
   return (
-    <nav className="fixed top-0 left-0 right-0 z-50 bg-white/95 backdrop-blur-xl border-b border-primary/10 shadow-lg shadow-primary/5">
-      <div className="max-w-7xl mx-auto px-6 py-2">
+    <nav className="fixed top-0 left-0 right-0 z-50 bg-white backdrop-blur-md border-b border-gray-200/60 shadow-sm">
+      <div className="max-w-7xl mx-auto px-6 py-0">
         <div className="flex items-center justify-between">
           <motion.button
             onClick={() => handleNavigate('home')}
@@ -49,41 +49,18 @@ export function Navigation({ currentSection, onNavigate }: NavigationProps) {
                   key={item.id}
                   onClick={() => handleNavigate(item.id)}
                   className={cn(
-                    "relative px-4 py-2 rounded-md text-sm font-medium flex items-center gap-2 group overflow-hidden",
+                    "relative px-3 py-0.5 rounded-md text-sm font-medium flex items-center gap-2 group overflow-hidden transition-all duration-300",
                     isActive
-                      ? "bg-primary text-primary-foreground"
-                      : "text-muted-foreground"
+                      ? "text-gray-900"
+                      : "text-gray-600 hover:text-gray-900"
                   )}
-                  whileHover={{ scale: 1.05 }}
-                  whileTap={{ scale: 0.95 }}
-                  transition={{ type: 'spring', stiffness: 400, damping: 17 }}
                 >
-                  {!isActive && (
-                    <motion.div
-                      className="absolute inset-0 bg-muted rounded-md"
-                      initial={{ opacity: 0 }}
-                      whileHover={{ opacity: 1 }}
-                      transition={{ duration: 0.2 }}
-                    />
-                  )}
-                  <motion.div
-                    className="relative z-10"
-                    whileHover={{ rotate: [0, -10, 10, -10, 0] }}
-                    transition={{ duration: 0.5 }}
-                  >
-                    <Icon className={cn("opacity-60", !isActive && "group-hover:opacity-100")} />
-                  </motion.div>
-                  <motion.span 
-                    className={cn(
-                      "relative z-10",
-                      isActive && "tracking-wide",
-                      !isActive && "group-hover:text-foreground"
-                    )}
-                    whileHover={{ letterSpacing: '0.05em' }}
-                    transition={{ duration: 0.2 }}
-                  >
+                  <div className="relative z-10">
+                    <Icon className="opacity-60 group-hover:opacity-100 transition-opacity duration-200" />
+                  </div>
+                  <span className="relative z-10">
                     {item.label}
-                  </motion.span>
+                  </span>
                 </motion.button>
               )
             })}

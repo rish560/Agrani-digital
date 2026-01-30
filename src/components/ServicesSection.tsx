@@ -148,7 +148,7 @@ function ServiceCard({ service, index }: { service: Service; index: number }) {
       onHoverEnd={() => setIsHovered(false)}
       className="group relative h-full"
     >
-      <Card className="h-full overflow-hidden border border-border/50 transition-all duration-500 hover:shadow-[0_20px_70px_rgba(0,0,0,0.15)] hover:scale-[1.02] hover:border-primary/30 bg-gradient-to-br from-card via-card to-primary/5">
+      <Card className="h-full overflow-hidden border border-gray-200 bg-white transition-all duration-300 hover:shadow-xl hover:scale-[1.01] hover:border-blue-200">
         <CardHeader className="space-y-4 pb-4">
           <div className="flex items-start justify-between">
             <motion.div 
@@ -199,13 +199,13 @@ function ServiceCard({ service, index }: { service: Service; index: number }) {
           </div>
 
           <div className="space-y-2">
-            <div className="text-xs font-bold tracking-wider uppercase text-muted-foreground">
+            <div className="text-xs font-bold tracking-wider uppercase text-blue-600">
               {service.tagline}
             </div>
-            <CardTitle className="text-2xl md:text-3xl leading-tight">
+            <CardTitle className="text-2xl md:text-3xl leading-tight text-gray-900">
               {service.title}
             </CardTitle>
-            <CardDescription className="text-base leading-relaxed">
+            <CardDescription className="text-base leading-relaxed text-gray-600">
               {service.description}
             </CardDescription>
           </div>
@@ -229,11 +229,11 @@ function ServiceCard({ service, index }: { service: Service; index: number }) {
                 className="flex items-start gap-3 group/item"
               >
                 <CheckCircle 
-                  className="mt-0.5 flex-shrink-0 text-foreground/70 group-hover/item:text-foreground transition-colors" 
+                  className="mt-0.5 flex-shrink-0 text-blue-600 group-hover/item:text-blue-700 transition-colors" 
                   size={18} 
                   weight="fill" 
                 />
-                <span className="text-sm text-muted-foreground group-hover/item:text-foreground transition-colors leading-relaxed">
+                <span className="text-sm text-gray-600 group-hover/item:text-gray-900 transition-colors leading-relaxed">
                   {detail}
                 </span>
               </motion.div>
@@ -503,8 +503,8 @@ const industries = [
 
 export function ServicesSection({ onNavigateToContact }: ServicesSectionProps) {
   return (
-    <section className="py-24 bg-background relative overflow-hidden">
-      <div className="absolute inset-0 bg-[radial-gradient(circle_at_30%_20%,_oklch(0.15_0_0_/_0.03),transparent_50%),radial-gradient(circle_at_70%_60%,_oklch(0.15_0_0_/_0.02),transparent_50%)]" />
+    <section className="py-24 bg-white relative overflow-hidden">
+      <div className="absolute inset-0 bg-[radial-gradient(circle_at_30%_20%,_rgba(59,130,246,0.05),transparent_50%),radial-gradient(circle_at_70%_60%,_rgba(59,130,246,0.03),transparent_50%)]" />
       
       <div className="max-w-7xl mx-auto px-4 sm:px-6 relative">
         <motion.div 
@@ -515,12 +515,12 @@ export function ServicesSection({ onNavigateToContact }: ServicesSectionProps) {
           transition={{ duration: 0.6 }}
         >
           <div className="inline-block">
-            <div className="text-xs font-bold tracking-widest uppercase text-muted-foreground mb-4">
+            <div className="text-xs font-bold tracking-widest uppercase text-blue-600 mb-3">
               What We Do
             </div>
-            <h2 className="text-3xl sm:text-4xl md:text-5xl lg:text-6xl font-bold tracking-tight">Our Services</h2>
+            <h2 className="text-4xl sm:text-5xl md:text-6xl font-bold tracking-tight text-gray-900 mb-4">Our Services</h2>
           </div>
-          <p className="text-base sm:text-lg md:text-xl text-muted-foreground max-w-3xl mx-auto leading-relaxed">
+          <p className="text-lg sm:text-xl text-gray-600 max-w-3xl mx-auto leading-relaxed">
             Comprehensive consulting solutions designed to drive digital transformation, 
             optimize operations, and accelerate growth across your entire organization.
           </p>
@@ -567,11 +567,11 @@ export function ServicesSection({ onNavigateToContact }: ServicesSectionProps) {
                   transition={{ delay: idx * 0.05 }}
                   className="group"
                 >
-                  <div className="p-6 bg-card border-2 border-border rounded-xl text-center space-y-3 hover:bg-muted hover:border-foreground/20 hover:scale-105 transition-all duration-300 h-full flex flex-col items-center justify-center">
+                  <div className="p-6 bg-blue-50 border-2 border-blue-100 rounded-xl text-center space-y-3 hover:bg-blue-100 hover:border-blue-300 hover:scale-105 transition-all duration-300 h-full flex flex-col items-center justify-center">
                     <div className="flex justify-center group-hover:scale-110 transition-transform">
                       <IconComponent />
                     </div>
-                    <div className="text-sm font-medium leading-tight">{industry.name}</div>
+                    <div className="text-sm font-medium leading-tight text-gray-900">{industry.name}</div>
                   </div>
                 </motion.div>
               )
@@ -586,18 +586,18 @@ export function ServicesSection({ onNavigateToContact }: ServicesSectionProps) {
           viewport={{ once: true }}
           transition={{ delay: 0.3 }}
         >
-          <div className="relative inline-block p-12 bg-gradient-to-br from-foreground to-foreground/90 text-background rounded-2xl space-y-6 overflow-hidden">
-            <div className="absolute inset-0 bg-[radial-gradient(circle_at_50%_50%,_oklch(1_0_0_/_0.1),transparent_70%)]" />
+          <div className="relative inline-block p-12 bg-gradient-to-r from-purple-600 via-purple-500 to-purple-600 text-white rounded-2xl space-y-6 overflow-hidden">
+            <div className="absolute inset-0 bg-[radial-gradient(circle_at_50%_50%,_rgba(255,255,255,0.1),transparent_70%)]" />
             <div className="relative z-10">
-              <h3 className="text-3xl md:text-4xl font-bold mb-4">Ready to Transform Your Business?</h3>
-              <p className="text-background/80 max-w-xl mx-auto text-lg leading-relaxed mb-6">
+              <h3 className="text-3xl md:text-4xl font-bold mb-4 text-white">Ready to Transform Your Business?</h3>
+              <p className="text-white/90 max-w-xl mx-auto text-lg leading-relaxed mb-6">
                 Let's discuss how our strategic and cloud consulting services can help you achieve your business objectives.
               </p>
               <Button 
                 size="lg" 
                 onClick={onNavigateToContact} 
                 variant="secondary"
-                className="group text-base px-8 py-6 bg-background text-foreground hover:bg-background/90 hover:scale-105 transition-all shadow-xl"
+                className="group text-base px-8 py-6 bg-white text-purple-700 hover:bg-purple-50 hover:scale-105 transition-all shadow-xl"
               >
                 Schedule a Consultation
                 <ArrowRight className="ml-2 group-hover:translate-x-1 transition-transform" weight="bold" />

@@ -764,7 +764,7 @@ export function BlogSection({ onNavigateToContact }: BlogSectionProps) {
   }
 
   return (
-    <section className="py-12 sm:py-24 bg-background">
+    <section className="py-12 sm:py-24 bg-gray-50">
       <div className="max-w-7xl mx-auto px-4 sm:px-6">
         <motion.div 
           className="text-center space-y-4 mb-12 sm:mb-16"
@@ -772,8 +772,8 @@ export function BlogSection({ onNavigateToContact }: BlogSectionProps) {
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.6 }}
         >
-          <h2 className="text-3xl sm:text-4xl md:text-5xl font-bold tracking-tight">Insights & Perspectives</h2>
-          <p className="text-base sm:text-lg text-muted-foreground max-w-3xl mx-auto">
+          <h2 className="text-4xl sm:text-5xl md:text-6xl font-bold tracking-tight text-gray-900">Insights & Perspectives</h2>
+          <p className="text-lg sm:text-xl text-gray-600 max-w-3xl mx-auto">
             Expert analysis, industry trends, and practical guidance from our team of strategic and cloud consulting professionals.
           </p>
         </motion.div>
@@ -787,23 +787,23 @@ export function BlogSection({ onNavigateToContact }: BlogSectionProps) {
           {blogPosts.map((post) => (
             <motion.div key={post.id} variants={cardVariants}>
               <Card
-              className="group cursor-pointer hover:shadow-lg transition-all duration-300 hover:scale-[1.02] flex flex-col"
+              className="group cursor-pointer bg-white border-gray-200 hover:border-blue-300 hover:shadow-[0_10px_40px_rgba(59,130,246,0.15)] transition-all duration-300 hover:scale-[1.02] flex flex-col"
               onClick={() => setSelectedPost(post)}
             >
-              <div className="relative overflow-hidden rounded-t-lg bg-card border-b border-border">
+              <div className="relative overflow-hidden rounded-t-lg bg-gray-50 border-b border-gray-200">
                 {post.sketch}
               </div>
               <CardHeader className="flex-grow">
                 <div className="mb-2">
                   <Badge variant="secondary">{post.category}</Badge>
                 </div>
-                <CardTitle className="text-xl group-hover:text-primary transition-colors line-clamp-2">
+                <CardTitle className="text-xl text-gray-900 group-hover:text-blue-600 transition-colors line-clamp-2">
                   {post.title}
                 </CardTitle>
-                <CardDescription className="line-clamp-3">{post.excerpt}</CardDescription>
+                <CardDescription className="line-clamp-3 text-gray-600">{post.excerpt}</CardDescription>
               </CardHeader>
               <CardContent>
-                <div className="flex items-center justify-between text-xs text-muted-foreground">
+                <div className="flex items-center justify-between text-xs text-gray-500">
                   <div className="flex items-center gap-1">
                     <User size={14} />
                     {post.author}

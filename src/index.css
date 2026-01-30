@@ -8,25 +8,25 @@
 }
 
 :root {
-  --background: oklch(0.99 0.005 90);
-  --foreground: oklch(0.18 0.015 250);
-  --card: oklch(1 0.002 90);
-  --card-foreground: oklch(0.18 0.015 250);
-  --popover: oklch(1 0.002 90);
-  --popover-foreground: oklch(0.18 0.015 250);
-  --primary: oklch(0.50 0.20 260);
-  --primary-foreground: oklch(0.99 0.005 90);
-  --secondary: oklch(0.96 0.008 250);
-  --secondary-foreground: oklch(0.18 0.015 250);
-  --muted: oklch(0.97 0.005 250);
-  --muted-foreground: oklch(0.50 0.012 250);
-  --accent: oklch(0.55 0.22 260);
-  --accent-foreground: oklch(0.99 0.005 90);
+  --background: oklch(0.99 0.002 240);
+  --foreground: oklch(0.15 0.01 240);
+  --card: oklch(1 0 0);
+  --card-foreground: oklch(0.15 0.01 240);
+  --popover: oklch(1 0 0);
+  --popover-foreground: oklch(0.15 0.01 240);
+  --primary: oklch(0.55 0.20 240);
+  --primary-foreground: oklch(0.99 0.002 240);
+  --secondary: oklch(0.95 0.01 240);
+  --secondary-foreground: oklch(0.15 0.01 240);
+  --muted: oklch(0.96 0.005 240);
+  --muted-foreground: oklch(0.45 0.01 240);
+  --accent: oklch(0.50 0.22 240);
+  --accent-foreground: oklch(0.99 0.002 240);
   --destructive: oklch(0.58 0.22 25);
-  --destructive-foreground: oklch(0.99 0.005 90);
-  --border: oklch(0.90 0.006 250);
-  --input: oklch(0.90 0.006 250);
-  --ring: oklch(0.50 0.20 260);
+  --destructive-foreground: oklch(0.99 0.002 240);
+  --border: oklch(0.90 0.005 240);
+  --input: oklch(0.93 0.005 240);
+  --ring: oklch(0.55 0.20 240);
   --radius: 0.5rem;
 }
 
@@ -97,6 +97,25 @@ h1, h2, h3, h4, h5, h6 {
   background: rgba(255, 255, 255, 0.05);
   backdrop-filter: blur(12px);
   border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+/* Avyann-style gradient text */
+.gradient-text {
+  background: linear-gradient(135deg, #2563eb 0%, #3b82f6 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+/* Card hover effect like Avyann */
+.card-hover {
+  transition: all 0.3s ease;
+}
+
+.card-hover:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 10px 30px rgba(37, 99, 235, 0.15);
+  border-color: rgba(37, 99, 235, 0.3);
 }
 
 /* Elegant glow effect */
