@@ -11,7 +11,7 @@ export function VisionMissionSection() {
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.6 }}
         >
-          <h2 className="text-4xl sm:text-5xl md:text-6xl font-bold tracking-tight text-gray-900">Vision & Mission</h2>
+          <h2 className="text-3xl sm:text-4xl md:text-5xl lg:text-6xl font-bold tracking-tight text-gray-900">Vision & Mission</h2>
           <p className="text-lg sm:text-xl text-gray-600 max-w-3xl mx-auto">
             Our guiding principles that shape the future we're building and the impact we aspire to create.
           </p>

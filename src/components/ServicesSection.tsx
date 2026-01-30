@@ -518,7 +518,7 @@ export function ServicesSection({ onNavigateToContact }: ServicesSectionProps) {
             <div className="text-xs font-bold tracking-widest uppercase text-blue-600 mb-3">
               What We Do
             </div>
-            <h2 className="text-4xl sm:text-5xl md:text-6xl font-bold tracking-tight text-gray-900 mb-4">Our Services</h2>
+            <h2 className="text-3xl sm:text-4xl md:text-5xl lg:text-6xl font-bold tracking-tight text-gray-900 mb-4">Our Services</h2>
           </div>
           <p className="text-lg sm:text-xl text-gray-600 max-w-3xl mx-auto leading-relaxed">
             Comprehensive consulting solutions designed to drive digital transformation, 
@@ -548,7 +548,7 @@ export function ServicesSection({ onNavigateToContact }: ServicesSectionProps) {
           transition={{ delay: 0.2 }}
         >
           <div className="text-center space-y-4">
-            <h3 className="text-2xl sm:text-3xl md:text-4xl font-bold">Industries We Serve</h3>
+            <h3 className="text-xl sm:text-2xl md:text-3xl lg:text-4xl font-bold">Industries We Serve</h3>
             <p className="text-sm sm:text-base text-muted-foreground max-w-2xl mx-auto leading-relaxed">
               Our domain expertise spans across multiple industries, enabling us to deliver 
               tailored solutions that address unique sector-specific challenges.

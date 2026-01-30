@@ -37,7 +37,7 @@ export function Navigation({ currentSection, onNavigate }: NavigationProps) {
             whileTap={{ scale: 0.95 }}
             transition={{ type: 'spring', stiffness: 400, damping: 17 }}
           >
-            <img src="/final-logo.png" alt="Agrani Digital" className="h-25 w-auto" />
+            <img src="/final-logo.png" alt="Agrani Digital" className="h-16 sm:h-20 md:h-25 w-auto" />
           </motion.button>
 
           <div className="hidden md:flex items-center gap-1">

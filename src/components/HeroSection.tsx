@@ -47,23 +47,23 @@ export function HeroSection({ onNavigateToServices, onNavigateToContact }: HeroS
         </svg>
       </div>
 
-      <div className="relative max-w-7xl mx-auto px-4 sm:px-6 py-20 sm:py-32 text-center">
+      <div className="relative max-w-7xl mx-auto px-4 sm:px-6 py-16 sm:py-24 md:py-32 text-center">
         <motion.div 
-          className="space-y-6 sm:space-y-8"
+          className="space-y-4 sm:space-y-6 md:space-y-8"
           variants={containerVariants}
           initial="hidden"
           animate="visible"
         >
           <motion.div 
             variants={itemVariants}
-            className="inline-block px-5 py-2.5 bg-blue-50 border border-blue-100 rounded-full text-sm font-semibold text-blue-700 mb-4"
+            className="inline-block px-4 py-2 sm:px-5 sm:py-2.5 bg-blue-50 border border-blue-100 rounded-full text-xs sm:text-sm font-semibold text-blue-700 mb-2 sm:mb-4"
           >
             Strategic Excellence. Cloud Innovation.
           </motion.div>
           
           <motion.h1 
             variants={itemVariants}
-            className="text-4xl sm:text-5xl md:text-6xl lg:text-7xl font-bold tracking-tight leading-[1.1] max-w-5xl mx-auto text-gray-900"
+            className="text-3xl sm:text-4xl md:text-5xl lg:text-6xl xl:text-7xl font-bold tracking-tight leading-[1.1] max-w-5xl mx-auto text-gray-900 px-2"
           >
             Transforming Businesses Through{' '}
             <span className="text-blue-800 font-extrabold">Strategic</span>{' '}
@@ -72,7 +72,7 @@ export function HeroSection({ onNavigateToServices, onNavigateToContact }: HeroS
 
           <motion.p 
             variants={itemVariants}
-            className="text-lg sm:text-xl md:text-2xl text-gray-600 max-w-3xl mx-auto leading-relaxed font-normal"
+            className="text-base sm:text-lg md:text-xl lg:text-2xl text-gray-600 max-w-3xl mx-auto leading-relaxed font-normal px-2"
           >
             Agrani Digital empowers organizations to navigate complex technological landscapes with confidence. 
             We deliver world-class strategic consulting and cloud transformation services that drive measurable 
@@ -81,12 +81,12 @@ export function HeroSection({ onNavigateToServices, onNavigateToContact }: HeroS
 
           <motion.div 
             variants={itemVariants}
-            className="flex flex-col sm:flex-row gap-4 justify-center items-center pt-6"
+            className="flex flex-col sm:flex-row gap-3 sm:gap-4 justify-center items-center pt-4 sm:pt-6 w-full sm:w-auto px-4 sm:px-0"
           >
             <Button
               size="lg"
               onClick={onNavigateToServices}
-              className="group text-base px-8 py-6 bg-blue-600 hover:bg-blue-700 text-white rounded-lg shadow-lg hover:shadow-xl transition-all duration-200 font-semibold"
+              className="group text-sm sm:text-base px-6 py-5 sm:px-8 sm:py-6 bg-blue-600 hover:bg-blue-700 text-white rounded-lg shadow-lg hover:shadow-xl transition-all duration-200 font-semibold w-full sm:w-auto"
             >
               Explore Our Services
               <ArrowRight className="ml-2 group-hover:translate-x-1 transition-transform" />
@@ -95,7 +95,7 @@ export function HeroSection({ onNavigateToServices, onNavigateToContact }: HeroS
               size="lg"
               variant="outline"
               onClick={onNavigateToContact}
-              className="text-base px-6 sm:px-8 w-full sm:w-auto hover:bg-foreground hover:text-background transition-all duration-200"
+              className="text-sm sm:text-base px-6 py-5 sm:px-8 sm:py-6 w-full sm:w-auto hover:bg-foreground hover:text-background transition-all duration-200"
             >
               Get in Touch
             </Button>

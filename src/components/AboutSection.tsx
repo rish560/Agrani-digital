@@ -109,7 +109,7 @@ export function AboutSection() {
               <span className="text-sm font-medium text-blue-700">Who We Are</span>
             </div>
             
-            <h2 className="text-4xl sm:text-5xl md:text-6xl font-bold tracking-tight text-gray-900">
+            <h2 className="text-3xl sm:text-4xl md:text-5xl lg:text-6xl font-bold tracking-tight text-gray-900">
               About{' '}
               <span className="relative inline-block text-blue-600">
                 Agrani Digital

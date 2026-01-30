@@ -772,7 +772,7 @@ export function BlogSection({ onNavigateToContact }: BlogSectionProps) {
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.6 }}
         >
-          <h2 className="text-4xl sm:text-5xl md:text-6xl font-bold tracking-tight text-gray-900">Insights & Perspectives</h2>
+          <h2 className="text-3xl sm:text-4xl md:text-5xl lg:text-6xl font-bold tracking-tight text-gray-900">Insights & Perspectives</h2>
           <p className="text-lg sm:text-xl text-gray-600 max-w-3xl mx-auto">
             Expert analysis, industry trends, and practical guidance from our team of strategic and cloud consulting professionals.
           </p>
